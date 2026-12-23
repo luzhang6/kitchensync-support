@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KitchenSync — Synchronized Multi-Dish Cooking Timeline for iOS</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <meta name="description" content="Enter your dishes and target serving time—KitchenSync calculates backwards into one synchronized cooking timeline with Dynamic Island & Lock Screen Live Activities." />
+  <meta property="og:title" content="KitchenSync — Multi-Dish Cooking Timeline for iOS" />
+  <meta property="og:description" content="Back-calculated multi-dish cooking cues, Running Behind +5m sync shift, and Dynamic Island Live Activities. 100% on-device, zero ads." />
+  <meta property="og:image" content="./icon.png" />
+  <style>
+    :root {
+      --bg-top: #fcf6ef;
+      --bg-bot: #f3e4d4;
+      --terracotta: #cc6338;
+      --charcoal: #26201c;
+      --muted: #6e5c51;
+      --card: rgba(255, 255, 255, 0.94);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Helvetica Neue", sans-serif;
+      color: var(--charcoal);
+      background: linear-gradient(180deg, var(--bg-top), var(--bg-bot));
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .app-icon {
+      width: 104px;
+      height: 104px;
+      border-radius: 24px;
+      box-shadow: 0 14px 32px rgba(38, 32, 28, 0.20);
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--terracotta);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 40px;
+      letter-spacing: -0.6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 18px;
+      margin: 0 auto;
+      max-width: 560px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(38, 32, 28, 0.08);
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--terracotta);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .panel {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px;
+      margin-top: 20px;
+      box-shadow: 0 8px 24px rgba(38, 32, 28, 0.08);
+    }
+    .panel h2 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+    .panel p, .panel li {
+      color: #4b3d35;
+      font-size: 15px;
+    }
+    a {
+      color: var(--terracotta);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img class="app-icon" src="./icon.png" alt="KitchenSync App Icon" />
+      <div><span class="badge">MULTI-DISH COOKING TIMELINE FOR iOS</span></div>
+      <h1>KitchenSync</h1>
+      <p class="subtitle">Enter your dishes and target serving time—KitchenSync calculates backwards into one synchronized cooking timeline so every dish finishes hot at the exact same moment.</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Backward Timeline Math</h3>
+        <p>Automatically consolidates oven preheats and aligns prep, cook, and rest durations so nothing sits cold waiting for the sides.</p>
+      </div>
+      <div class="card">
+        <h3>Dynamic Island Live Cues</h3>
+        <p>Track your next kitchen action and live countdown right from Dynamic Island and your Lock Screen—hands-free while you cook.</p>
+      </div>
+      <div class="card">
+        <h3>Running Behind +5m</h3>
+        <p>Tap one button mid-cook to dynamically shift all remaining unstarted cues and your serving time without breaking dish alignment.</p>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2>Support &amp; FAQ</h2>
+      <ul>
+        <li><strong>How do I start a synchronized meal?</strong> Pick a built-in preset (such as <em>Weeknight Salmon &amp; Veggies</em> or <em>Sunday Roast Chicken</em>) or add your own dishes, set your target serving time, and tap <em>Start Synchronized Cook</em>.</li>
+        <li><strong>How do I restore KitchenSync Pro?</strong> Open the <em>Settings</em> tab and tap <em>Restore Purchases</em>.</li>
+        <li><strong>Is my data private?</strong> Yes—100% of your saved templates and cooking timelines remain locally on your device with zero account or login required.</li>
+        <li><strong>How do I delete my local data?</strong> Open <em>Settings → Delete All Local Data</em> anytime.</li>
+      </ul>
+      <p>Questions or feedback? Contact Lu Zhang at <a href="mailto:luz94103@gmail.com">luz94103@gmail.com</a>.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Legal</h2>
+      <p>
+        <a href="./privacy.html">Privacy Policy &amp; Terms</a> &nbsp;•&nbsp;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Lu Zhang · KitchenSync for iOS
+    </footer>
+  </div>
+</body>
+</html>
